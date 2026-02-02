@@ -1,0 +1,17 @@
+# Tratamiento de datos
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+
+# Procesamiento de imágenes
+opencv-python
+Pillow
+
+# Inteligencia Artificial (PyTorch y YOLO)
+torch
+torchvision
+torchaudio
+ultralytics  # Librería oficial para usar YOLO de forma sencilla
+scikit-learn
